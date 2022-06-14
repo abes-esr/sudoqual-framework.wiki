@@ -1465,7 +1465,7 @@ de *cmd.exe* est conseillée.*
 
 Le mode de liage du CLI s'active en spécifiant `link` en premier
 paramètre de la ligne de commande, puis il faut lui passer un fichier
-d'entrée conforme aux spécifications du module de liage (cf. section ).
+d'entrée conforme aux spécifications du module de liage (cf. [Spécification entrée/sortie : section 1](#sp%C3%A9cification-entr%C3%A9esortie) ).
 
 Ce fichier d'entrée peut être passé soit sur l'entrée standard, soit par
 l'option `--input` :
