@@ -660,6 +660,8 @@ LinkingModule --> RuleEngine
 
 ```
 
+![image](https://user-images.githubusercontent.com/10114671/173532270-651e01ca-5715-4ee5-a624-90c6509ecff3.png)
+
 ## Les différentes fonctionnalités
 
 Cette partie présente les différents *services* (fonctionnalités)
