@@ -150,7 +150,7 @@ documentaire à travers une interface conviviale.
 2.  L'utilisateur souhaite obtenir :
 
     Une visualisation efficiente des résultats du scénario précédent
-    (cf. ).
+    (cf. [Diagnostic des liens RC-RA pour une appelation](#diagnostic-des-liens-rc-ra-pour-une-appellation)).
 
 3.  L'utilisateur souhaite pouvoir :
 
